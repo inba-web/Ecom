@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Outfit;
+}
+
+body{
+    background-color: #fff;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.logo{
+    margin: 20px 0;
+}
+
+.signup-container{
+    max-width: 350px;
+    border: 1px solid #d2d2d2;
+    margin: auto;
+    border-radius: 6px;
+    text-align: left;
+    padding: 0 20px;
+}
+
+.signup-container .title-text{
+    font-size: 28px;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.already-customer{
+    font-size: 18px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.already-customer span{
+    color: #0066c0;
+}
+
+.email-lable, .name-lable,.password-label{
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-top: 20px;
+}
+
+.signup-container input{
+    width: 100%;
+    border-radius: 4px;
+    padding: 5px;
+    margin-top: 3px;
+    border: 1px solid #a0a0a0;
+}
+
+.continue-btn{
+    width: 100%;
+    padding: 10px 20px;
+    margin: 10px 0;
+    background-color: #ffd814;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.continue-btn:hover{
+    background-color: #ebc712;
+}
+
+.exclamation-label{
+    font-size: 13px;
+    font-weight: 300;
+    margin-top: 10px;
+}
+
+.fa-solid{
+    color: #007185;
+}
+
+.work{
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.business-account{
+    color: #0066c0;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.privacy-notice{
+    font-size: 13px;
+    font-weight: 300;
+    margin: 30px 0;
+}
+
+.privacy-notice span{
+    color: #0066c0;
+    text-decoration: underline;
+}
+
+.horizontal-line{
+    height: 1px;
+    border-top: 1px solid #d9d5d5;
+    background-color: transparent;
+}
+
+.footer-line{
+    margin: 30px 0;
+    background-color: transparent;
+    border-top: 1px solid #a0a0a0;
+}
+
+footer{
+    height: auto;
+    width: 100%;
+    max-height: 200px;
+    padding: 20px 0;
+}
+
+footer .footer-links{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer .footer-links a{
+    color: #0066c0;
+    font-size: 13px;
+    font-weight: 300;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.footer-text{
+    font-size: 13px;
+    margin: 10px 0;
+    font-weight: 200;
+    letter-spacing: 0.5px;
+}
+
+.signup-container .email:focus,.password-input:focus,.name:focus{
+    outline: none;
+    border: 2px solid #0066c0;
+}
